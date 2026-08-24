@@ -1,0 +1,8 @@
+{
+  "name": "multi-perspective-review",
+  "version": "1.0.0",
+  "description": "Analyze any idea, decision, plan, or document from multiple independent perspectives in parallel, then synthesize the findings into one report",
+  "author": {
+    "name": "Claude"
+  }
+}
